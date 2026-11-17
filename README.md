@@ -1,35 +1,39 @@
 # Joel Banta
 
-**Applied AI Systems Architect · Product Builder · Research & Development**
+**Applied AI Systems Architect · Inventor · Product Builder**
 
-I build and ship applied AI products and enterprise systems, with a focus on practical deployment, reliability, security, and real-world adoption.
+I build AI products, software systems, research tools, and experiences that connect ambitious ideas to practical use.
 
-Most of my current product and R&D work is private by design. The public work below is intentionally limited to selected proof artifacts that demonstrate product judgment, engineering range, and enterprise AI experience without exposing proprietary implementation details or unreleased IP.
+My work spans enterprise AI, agent systems, product engineering, research, and design—from early concepts through working applications and public-facing products.
 
-## Current areas of work
+## The Institutional Intent Compiler
 
-- Applied AI and enterprise AI systems
-- Agentic and workflow-oriented applications
-- Secure cloud architecture and identity-aware systems
-- AI product engineering from prototype through production
-- Research platforms and data-driven applications
-- Forward-deployed engineering and technical AI strategy
+At [The Great Transition Co.](https://greattransition.co/), I’m building the **[Institutional Intent Compiler (IIC)](https://greattransition.co/products/iic/)**.
 
-## Core stack
+The IIC helps organizations understand how work moves across their systems, identify opportunities for improvement, and make informed decisions about where AI can help.
 
-TypeScript / JavaScript · Python · Go · SQL · React · Next.js · FastAPI · PostgreSQL · Supabase · Azure · Microsoft Graph · Entra ID · Docker · GitHub Actions
+Its development brings together evidence-driven workflows, identity-aware access, data governance, human review, automated validation, and deployment readiness.
+
+## Areas of work
+
+- **Applied AI and agents** — building and researching AI-enabled workflows, agent systems, memory, and continuity.
+- **Product and systems engineering** — creating full-stack applications with attention to authorization, privacy, reliability, testing, and release safeguards.
+- **Research and evidence** — developing tools that make sources, assumptions, and uncertainty visible.
+- **Invention and design** — working across digital and physical products; named inventor on a granted U.S. patent.
+- **Creative technology** — bringing together product design, media, and storytelling to make complex ideas accessible.
 
 ## Selected public work
 
-- **[Enterprise AI Deployment Playbook](https://github.com/irvinbuffalo/enterprise-ai-deployment-playbook)** — a synthetic reference for deploying governed AI in complex enterprise environments.
-- **[EchoSoul.my](https://github.com/echosoul-my/echosoul-product-overview)** — a public product overview for an AI companion designed around trust, continuity, and user control.
-- **[TheBuildOff.ai](https://github.com/theBuildOff-ai/thebuildoff-product-overview)** — a public product overview for an AI-enabled physical and digital leadership experience.
-- **[Household Sovereignty Index](https://hsindex.netlify.app/)** — a live research-beta project exploring household energy, compute, and economic optionality.
+- **[EchoSoul.my](https://github.com/echosoul-my/echosoul-product-overview)** — an AI companion in private beta, designed around trust, continuity, consent, and user control.
+- **[TheBuildOff.ai](https://github.com/theBuildOff-ai/thebuildoff-product-overview)** — an AI-enabled business simulation and workshop product connecting physical and digital experiences.
+- **[Household Sovereignty Index](https://hsindex.netlify.app/)** — a live research beta exploring household energy, compute, and economic optionality.
+- **[Ferris Wheel Heritage](https://ferriswheelheritage.org/)** — a public history and research website centered on engineering heritage and archival material.
+- **[Enterprise AI Deployment Playbook](https://github.com/irvinbuffalo/enterprise-ai-deployment-playbook)** — a synthetic reference for governed AI deployment, evaluation, and human review.
 
-## Private work
+## Technologies
 
-Much of my recent engineering work is intentionally private because it includes active product development, proprietary R&D, and unreleased systems.
+TypeScript · JavaScript · Python · Go · SQL · Swift · React · Next.js · FastAPI · PostgreSQL · Supabase · Azure · Microsoft Graph · Entra ID · Docker · GitHub Actions
 
-I can discuss the scope of that work, my role, and the outcomes in an interview without publishing protected source, internal architecture, or product IP.
+Much of my active product development and R&D takes place in private repositories. I share selected products and public references here while keeping proprietary work protected.
 
 [joelbanta.com](https://joelbanta.com)
