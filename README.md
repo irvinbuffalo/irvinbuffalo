@@ -1,39 +1,71 @@
 # Joel Banta
 
-**Applied AI Systems Architect · Inventor · Product Builder**
+**Applied AI Systems Architect · Agent-Assisted Engineering · Inventor**
 
-I build AI products, software systems, research tools, and experiences that connect ambitious ideas to practical use.
+I turn research questions and product ideas into working software. I’m comfortable working across languages and toolchains, with a particular strength in **architecting systems and directing AI coding agents** through implementation, integration, and verification.
 
-My work spans enterprise AI, agent systems, product engineering, research, and design—from early concepts through working applications and public-facing products.
+My work spans institutional intelligence, AI memory and reasoning, experimental perception research, household economics, and physical invention. Curiosity sets the direction; specifications, experiments, and working products give the work something concrete to answer to.
 
-## The Institutional Intent Compiler
+[Explore the work](#work-you-can-visit) · [Research](#research-and-invention) · [Writing](#the-possible-age) · [Personal site](https://www.joelbanta.com/)
 
-At [The Great Transition Co.](https://greattransition.co/), I’m building the **[Institutional Intent Compiler (IIC)](https://greattransition.co/products/iic/)**.
+## Engineering activity
 
-The IIC helps organizations understand how work moves across their systems, identify opportunities for improvement, and make informed decisions about where AI can help.
+<a href="https://github.com/irvinbuffalo?tab=overview">
+  <img src="assets/github-activity.svg" alt="Joel Banta’s GitHub contributions in the last year, active days, longest active run in the displayed period, and daily contribution calendar." width="100%" />
+</a>
 
-Its development brings together evidence-driven workflows, identity-aware access, data governance, human review, automated validation, and deployment readiness.
+Publicly visible GitHub activity, refreshed daily. [View the source calendar](https://github.com/irvinbuffalo?tab=overview) · [About these statistics](STATS.md)
 
-## Areas of work
+## Work you can visit
 
-- **Applied AI and agents** — building and researching AI-enabled workflows, agent systems, memory, and continuity.
-- **Product and systems engineering** — creating full-stack applications with attention to authorization, privacy, reliability, testing, and release safeguards.
-- **Research and evidence** — developing tools that make sources, assumptions, and uncertainty visible.
-- **Invention and design** — working across digital and physical products; named inventor on a granted U.S. patent.
-- **Creative technology** — bringing together product design, media, and storytelling to make complex ideas accessible.
+At **[The Great Transition Co.](https://greattransition.co/)**, I’m building the **Institutional Intent Compiler (IIC)** to help organizations understand how work happens and make informed decisions about where AI can create value. The engineering work brings together customer-controlled deployment, identity and authorization, evidence, human review, and release verification.
 
-## Selected public work
+Across the portfolio, there are working products, public research tools, and sites that make the ideas tangible. The links below indicate what is available to a visitor today.
 
-- **[EchoSoul.my](https://github.com/echosoul-my/echosoul-product-overview)** — an AI companion in private beta, designed around trust, continuity, consent, and user control.
-- **[TheBuildOff.ai](https://github.com/theBuildOff-ai/thebuildoff-product-overview)** — an AI-enabled business simulation and workshop product connecting physical and digital experiences.
-- **[Household Sovereignty Index](https://hsindex.netlify.app/)** — a live research beta exploring household energy, compute, and economic optionality.
-- **[Ferris Wheel Heritage](https://ferriswheelheritage.org/)** — a public history and research website centered on engineering heritage and archival material.
-- **[Enterprise AI Deployment Playbook](https://github.com/irvinbuffalo/enterprise-ai-deployment-playbook)** — a synthetic reference for governed AI deployment, evaluation, and human review.
+| Work | Focus and stage | Explore |
+| :--- | :--- | :--- |
+| **Institutional Intent Compiler** | Institutional intelligence and enterprise AI. Product development with qualification in progress. | [Product overview & illustrated walkthrough](https://greattransition.co/products/iic/) |
+| **TheBuildOff.ai** | A working business simulation and leadership workshop product connecting physical and digital experiences. | [Product site](https://thebuildoff.ai/) · [Public overview](https://github.com/theBuildOff-ai/thebuildoff-product-overview) |
+| **EchoSoul.my** | An AI companion built around trust, continuity, consent, and user control. Private beta. | [Product site](https://echosoul.my/) · [Public overview](https://github.com/echosoul-my/echosoul-product-overview) |
+| **Household Sovereignty Index** | An interactive research app exploring household energy, local compute, and economic scenarios. Public beta. | [Use the calculator](https://hsindex.joelbanta.com/calculator) · [Research site](https://hsindex.joelbanta.com/) |
+| **DET research** | Experimental gaze and perception research, study design, and simulation. Public research site; pre-human study. | [Research site](https://det.joelbanta.com/) |
+| **Ferris Wheel Heritage** | A live public history and engineering-heritage website with an archive research experience. Archive access requires registration. | [Explore the site](https://ferriswheelheritage.org/) · [Archive](https://ferriswheelheritage.org/heritage/archive) |
 
-## Technologies
+## Research and invention
 
-TypeScript · JavaScript · Python · Go · SQL · Swift · React · Next.js · FastAPI · PostgreSQL · Supabase · Azure · Microsoft Graph · Entra ID · Docker · GitHub Actions
+**IntentNet — accountable autonomous work.** Long-horizon research and prototype engineering into how autonomous work can be coordinated with clear authority, reliable execution, and verifiable outcomes. This is a separate R&D program from IIC’s commercial offering.
 
-Much of my active product development and R&D takes place in private repositories. I share selected products and public references here while keeping proprietary work protected.
+**Thought Engine — memory, reasoning, and continuity.** Research and prototype software exploring how AI systems can use experience over time. Its current focus is experimental implementation and evaluation.
 
-[joelbanta.com](https://joelbanta.com)
+**DET — experimental gaze and perception research.** An independent research program refined through study design, simulation, and months of recurring discussions with researchers at the University of Alabama in Huntsville. The [public research site](https://det.joelbanta.com/) documents the questions, methodology, and current pre-human-study stage.
+
+**POV Case — physical product invention.** A smartphone case with a rear-facing viewfinder display for framing rear-camera self-recording. Named inventor on [U.S. Patent 12,695,820](https://patents.google.com/patent/US12695820B2/en).
+
+## How I build
+
+- **Architecture and specification.** Define the intended outcome, system boundaries, interfaces, and acceptance criteria.
+- **Agent-assisted implementation.** Coordinate coding agents across components and languages, keeping the product and architectural decisions coherent.
+- **Evidence and iteration.** Use tests, simulations, review, and working applications to examine behavior and guide the next change.
+- **Product responsibility.** Carry the work through integration, access controls, deployment, and the experience people actually use.
+
+I share the questions, capabilities, working products, and public evidence from these programs. Proprietary implementations and unpublished findings remain private.
+
+## The Possible Age
+
+I write **[The Possible Age](https://www.linkedin.com/newsletters/the-possible-age-7478207266370949120)** about how intelligence changes organizations, leadership, work, and what people can build. The writing connects the research and product work to a broader question: what becomes possible when more people can turn intent into something useful?
+
+- [The Product Is the Proof](https://www.linkedin.com/pulse/product-proof-joel-banta-op9ie)
+- [The Intent Chain](https://www.linkedin.com/pulse/intent-chain-joel-banta-f9r1e)
+- [AI Is an Architectural Event](https://www.linkedin.com/pulse/ai-architectural-event-joel-banta-tosne)
+
+## Technologies across my work
+
+TypeScript · JavaScript · Python · Go · SQL · Swift<br>
+React · Next.js · FastAPI · PostgreSQL · Supabase<br>
+Azure · Microsoft Graph · Entra ID · Docker · GitHub Actions
+
+**Public reference:** [Enterprise AI Deployment Playbook](https://github.com/irvinbuffalo/enterprise-ai-deployment-playbook) — a synthetic reference for governed AI deployment, evaluation, and human review.
+
+---
+
+[joelbanta.com](https://www.joelbanta.com/) · [The Great Transition Co.](https://greattransition.co/) · [The Possible Age](https://www.linkedin.com/newsletters/the-possible-age-7478207266370949120)
