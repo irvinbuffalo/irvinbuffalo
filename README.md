@@ -4,9 +4,7 @@
   <img src="assets/profile-hero-light.svg" alt="Joel Banta — Architect, Builder, Inventor. I turn ideas into working systems." width="100%">
 </picture>
 
-I architect AI systems, direct coding agents across languages, and turn methodical R&D into **working products and research tools**.
-
-[Explore the work ↓](#explore-what-im-building) · [Research & invention](#research--invention) · [Writing](#the-possible-age) · [Personal site ↗](https://www.joelbanta.com/)
+I architect and build **enterprise AI systems, working products, and experimental research tools**. I direct coding agents across languages and carry the work through discovery, integration, evaluation, and deployment.
 
 <a href="https://github.com/irvinbuffalo?tab=overview">
   <picture>
@@ -16,98 +14,135 @@ I architect AI systems, direct coding agents across languages, and turn methodic
   </picture>
 </a>
 
-<sub>Public GitHub activity · Daily refresh · <a href="STATS.md">Source & methodology</a></sub>
+<sub>Public GitHub activity · Weekly refresh · <a href="STATS.md">Source & methodology</a></sub>
 
-## Explore what I’m building
+## The Great Transition Co.
+
+Enterprise AI, workforce upskilling, and research into the products that come next.
+
+### Institutional Intent Compiler (IIC)
+
+<sub>FLAGSHIP PRODUCT · B2B ENTERPRISE</sub>
+
+Our flagship enterprise product, designed to **compress intent chains in a side tenant**—shortening the path from organizational intent to outcomes. IIC turns evidence about how work happens into actionable designs for engineering and human review.
+
+<a href="https://greattransition.co/products/iic/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/iic-feature-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/iic-feature-light.svg">
+    <img src="assets/iic-feature-light.svg" alt="IIC: intent-chain compression in a side tenant. A conceptual view of shortening the path from organizational intent to outcomes, with evidence and human authority preserved." width="100%">
+  </picture>
+</a>
+
+**Product development · Customer qualification in progress**
+
+Microsoft 365 integration · Customer-owned Azure architecture · Identity and authorization · Evidence provenance · Evaluation and human review
+
+[Explore the illustrated product walkthrough ↗](https://greattransition.co/products/iic/)
+
+### BuildOff.ai
+
+<sub>WORKFORCE EDUCATION & UPSKILLING · WORKING PRODUCT</sub>
+
+The workforce upskilling arm of The Great Transition Co. Hands-on business simulations and workshops help people build the judgment and practical skills to work with AI.
+
+[Visit BuildOff ↗](https://thebuildoff.ai/) · [Public product overview](https://github.com/theBuildOff-ai/thebuildoff-product-overview)
+
+### Company R&D
+
+Future products we’re developing to work with IIC.
 
 <table>
   <tr>
-    <td width="100%" valign="top">
-      <p><sub>THE GREAT TRANSITION CO. · CURRENT COMMERCIAL FOCUS</sub></p>
-      <h3>Institutional Intent Compiler</h3>
-      <p>Helping organizations understand how work happens—and where AI can create value.</p>
-      <p><strong>Product development</strong> · Qualification in progress</p>
-      <p><a href="https://greattransition.co/products/iic/">Explore the illustrated walkthrough ↗</a></p>
+    <td width="50%" valign="top">
+      <h4>IntentNet &amp; IntentExchange</h4>
+      <p>Research into intent coordination and exchange, developed as future products that extend the IIC ecosystem.</p>
+      <p><sub>RESEARCH &amp; PROTOTYPE DEVELOPMENT</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>Household Sovereignty Index</h4>
+      <p>A research instrument exploring household-controlled energy, compute, autonomous work, and economic independence.</p>
+      <p><sub>PUBLIC RESEARCH BETA</sub></p>
+      <p><a href="https://hsindex.joelbanta.com/">Explore the research site ↗</a></p>
     </td>
   </tr>
 </table>
 
+## Independent products
+
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>TheBuildOff.ai</h3>
-      <p>A business simulation and leadership workshop for exploring AI through experience.</p>
-      <p><sub>WORKING PRODUCT</sub></p>
-      <p><a href="https://thebuildoff.ai/">Visit product ↗</a> · <a href="https://github.com/theBuildOff-ai/thebuildoff-product-overview">Public overview</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Household Sovereignty Index</h3>
-      <p>An interactive research tool for household energy, local compute, and economic scenarios.</p>
-      <p><sub>PUBLIC RESEARCH BETA</sub></p>
-      <p><a href="https://hsindex.joelbanta.com/calculator">Use the calculator ↗</a> · <a href="https://hsindex.joelbanta.com/">Research site</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h3>EchoSoul.my</h3>
-      <p>An AI companion built around trust, continuity, consent, and user control.</p>
+      <p>An independently developed AI companion built around trust, continuity, consent, and user control.</p>
       <p><sub>PRIVATE BETA</sub></p>
       <p><a href="https://echosoul.my/">Visit product site ↗</a> · <a href="https://github.com/echosoul-my/echosoul-product-overview">Public overview</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>Ferris Wheel Heritage</h3>
-      <p>A public history website connecting engineering heritage with archive research.</p>
-      <p><sub>PUBLIC WEBSITE · ARCHIVE REQUIRES REGISTRATION</sub></p>
-      <p><a href="https://ferriswheelheritage.org/">Explore the site ↗</a> · <a href="https://ferriswheelheritage.org/heritage/archive">Archive</a></p>
+      <h3>POV Case</h3>
+      <p>A smartphone case with a rear-facing viewfinder for creators. Independently developed from concept through prototype engineering, manufacturing preparation, and an issued U.S. patent.</p>
+      <p><sub>PATENTED HARDWARE · COMMERCIALIZATION PARTNERSHIPS</sub></p>
+      <p><a href="https://www.panodesign.co/povcase">Explore the product ↗</a> · <a href="https://patents.google.com/patent/US12695820B2/en">U.S. Patent 12,695,820</a></p>
     </td>
   </tr>
 </table>
 
-## Research & invention
+## Independent research
 
-<details>
-<summary><strong>IntentNet</strong> · Accountable autonomous work <sub>— research prototypes</sub></summary>
+### Directional Eye Transmission (DET)
 
-Long-horizon research and prototype engineering into coordinating autonomous work with clear authority, reliable execution, and verifiable outcomes. A separate R&D program from IIC’s commercial offering.
+<sub>FEATURED RESEARCH · EXPERIMENTAL DESIGN</sub>
 
-</details>
+An independent research program I originated and brought to **UAH** for faculty collaboration. The study investigates whether blinded participants’ reported directions align with an unseen observer’s position beyond chance.
 
-<details>
-<summary><strong>Thought Engine</strong> · Memory, reasoning, and continuity <sub>— research prototypes</sub></summary>
+<a href="https://det.joelbanta.com/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/det-feature-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/det-feature-light.svg">
+    <img src="assets/det-feature-light.svg" alt="DET proposed study: eight fixed positions around a blinded participant, randomized active and sham trials, committed directional responses, and prespecified analysis. Conceptual design, not results." width="100%">
+  </picture>
+</a>
 
-Research and prototype software exploring how AI systems can use experience over time, with experimental implementation and evaluation at the center.
+I lead the research across study design, simulation, and research software, with recurring input from UAH faculty who have confirmed interest in collaborating.
 
-</details>
-
-<details>
-<summary><strong>DET</strong> · Experimental gaze and perception <sub>— pre-human study</sub></summary>
-
-An independent research program developed through study design, simulation, and months of recurring discussions with researchers at the University of Alabama in Huntsville. The public site documents the questions, methodology, and current research stage.
+**Study development · Institutional and ethics approvals pending**
 
 [Explore the public research site ↗](https://det.joelbanta.com/)
 
-</details>
+### Thought Engine
 
-<details>
-<summary><strong>POV Case</strong> · Physical product invention <sub>— granted U.S. patent</sub></summary>
+<sub>INDEPENDENT R&D · RESEARCH PROTOTYPES</sub>
 
-A smartphone case with a rear-facing viewfinder display for framing rear-camera self-recording. Named inventor on **U.S. Patent 12,695,820**.
-
-[View the patent ↗](https://patents.google.com/patent/US12695820B2/en)
-
-</details>
+Research and prototype software exploring memory, reasoning, and continuity: how AI systems can use experience over time, with experimental implementation and evaluation at the center.
 
 <sub>Public questions, capabilities, and evidence. Proprietary implementations and unpublished findings remain private.</sub>
 
-## The Possible Age
+## Writing
+
+### The Possible Age
 
 **Writing from the work.** How intelligence changes organizations, leadership, work, and what people can build.
 
-[Read the newsletter ↗](https://www.linkedin.com/newsletters/the-possible-age-7478207266370949120)
+[Read and subscribe ↗](https://www.linkedin.com/newsletters/the-possible-age-7478207266370949120)
 
 - [The Product Is the Proof](https://www.linkedin.com/pulse/product-proof-joel-banta-op9ie)
 - [The Intent Chain](https://www.linkedin.com/pulse/intent-chain-joel-banta-f9r1e)
+- [Welcome to the Intention Economy](https://www.linkedin.com/pulse/welcome-intention-economy-joel-banta-xmfee)
+- [On Building a Civilization Harness](https://www.linkedin.com/pulse/building-civilization-harness-joel-banta-iwf6e)
+- [You Can’t See the Future From Inside an Echo Chamber](https://www.linkedin.com/pulse/you-cant-see-future-from-inside-echo-chamber-joel-banta-1sove)
+- [Curiosity Is the First AI Skill](https://www.linkedin.com/pulse/curiosity-first-ai-skill-joel-banta-ssfde)
 - [AI Is an Architectural Event](https://www.linkedin.com/pulse/ai-architectural-event-joel-banta-tosne)
+
+## Family heritage & brand stewardship
+
+<details>
+<summary><strong>Ferris Wheel Heritage</strong> · Independent family effort</summary>
+
+A family-led effort to consolidate the Ferris Wheel Heritage brand and preserve and share our family archives. The project carries forward the legacy of my great-great-great-uncle, George Washington Gale Ferris Jr., inventor of the original Ferris wheel.
+
+[Explore the heritage project ↗](https://ferriswheelheritage.org/)
+
+</details>
 
 ## How I build
 
@@ -117,7 +152,9 @@ A smartphone case with a rear-facing viewfinder display for framing rear-camera 
 
 **Evaluate.** Use tests, simulations, review, and evidence to guide the next iteration.
 
-**Deliver.** Carry the work through integration, access controls, deployment, and the experience people use.
+**Deliver.** Carry the work through enterprise integration, access controls, deployment, and the experience people use.
+
+**Forward-deployed engineering:** My [Enterprise AI Deployment Playbook](https://github.com/irvinbuffalo/enterprise-ai-deployment-playbook) demonstrates a synthetic customer deployment pattern covering discovery, permission-aware RAG, workflow actions, evals, observability, governance, rollout, and adoption.
 
 <sub>TECHNOLOGIES ACROSS MY WORK</sub>
 

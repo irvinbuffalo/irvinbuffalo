@@ -21,7 +21,7 @@ The public aggregate snapshot is in [data/public-activity.json](data/public-acti
 
 ## Refresh and validation
 
-[The workflow](.github/workflows/refresh-activity.yml) is configured to refresh once a day, with a manual refresh option. GitHub schedules are best effort; the card's visible update date shows when its data was last retrieved successfully.
+[The workflow](.github/workflows/refresh-activity.yml) is configured to refresh once a week (Monday, 11:23 UTC), with a manual refresh option. Pushes do not trigger refreshes. GitHub schedules are best effort; the card's visible update date shows when its data was last retrieved successfully.
 
 Before replacing any output, the generator checks the headline, every dated tooltip, the calendar range, and the sum of all daily counts, then validates both generated SVG documents. If the fetch fails or GitHub changes the page format, the run fails and preserves the last good output. Each validated output is staged and atomically replaced. This site endpoint is not a guaranteed stable API.
 

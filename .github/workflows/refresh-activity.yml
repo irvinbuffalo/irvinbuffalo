@@ -2,13 +2,8 @@ name: Refresh public GitHub activity
 
 on:
   schedule:
-    - cron: '23 11 * * *'
+    - cron: '23 11 * * 1'
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - scripts/update_activity.py
-      - .github/workflows/refresh-activity.yml
 
 permissions:
   contents: write
