@@ -20,7 +20,7 @@ I architect and build **enterprise AI systems, working products, and experimenta
 
 Enterprise AI, workforce upskilling, and research into the products that come next.
 
-### Institutional Intent Compiler (IIC)
+##### Institutional Intent Compiler (IIC)
 
 <sub>FLAGSHIP PRODUCT · B2B ENTERPRISE</sub>
 
