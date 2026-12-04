@@ -197,13 +197,29 @@ def format_date(value: str) -> str:
     return f"{MONTHS[day.month - 1][:3]} {day.day}, {day.year}"
 
 
-def render_svg(data: dict) -> str:
+def render_svg(data: dict, theme: str = "dark") -> str:
+    """Render one GitHub-native theme; the legacy asset uses the dark variant."""
+    palettes = {
+        "light": {
+            "background": "#f6f8fa", "foreground": "#1f2328",
+            "muted": "#59636e", "border": "#d1d9e0",
+            "levels": ["#ebedf0", "#9be9a8", "#40c463", "#30a14e", "#216e39"],
+        },
+        "dark": {
+            "background": "#161b22", "foreground": "#e6edf3",
+            "muted": "#9da7b3", "border": "#30363d",
+            "levels": ["#202832", "#0e4429", "#006d32", "#26a641", "#39d353"],
+        },
+    }
+    if theme not in palettes:
+        raise ValueError("Activity theme must be light or dark")
+    palette = palettes[theme]
     total = data["total"]
     active = data["active_days"]
     longest = data["longest_active_run_in_displayed_period"]
     window = f'{format_date(data["start_date"])} – {format_date(data["end_date"])}'
     updated = format_date(data["retrieved_at"][:10])
-    title = f"Joel Banta — {total:,} GitHub contributions in the last year"
+    title = f"A year of building — Joel Banta: {total:,} GitHub contributions"
     description = (
         f"GitHub's public contribution calendar reports {total:,} contributions across "
         f"{active} active days. The longest consecutive active run in this displayed "
@@ -214,30 +230,30 @@ def render_svg(data: dict) -> str:
     # Each rolling digit has a final SVG transform independent of CSS animation.
     # Thus unsupported CSS and reduced-motion both show the correct final value.
     number = f"{total:,}"
-    digit_width = min(68.0, 520.0 / max(len(number) - 0.55 * number.count(","), 1))
-    font_size = min(104.0, digit_width * 1.6)
-    x = 48.0
+    digit_width = min(72.0, 480.0 / max(len(number) - 0.55 * number.count(","), 1))
+    font_size = min(112.0, digit_width * 1.6)
+    x = 40.0
     definitions, keyframes, digits = [], [], []
     for index, character in enumerate(number):
         if character == ",":
-            digits.append(f'<text x="{x:.1f}" y="234" class="hero">,</text>')
+            digits.append(f'<text x="{x:.1f}" y="174" class="hero">,</text>')
             x += digit_width * 0.45
             continue
         target = 10 + int(character)
-        distance = target * 124
+        distance = target * 140
         clip_id = f"digit-{index}"
         definitions.append(
-            f'<clipPath id="{clip_id}"><rect x="{x - 3:.1f}" y="141" '
-            f'width="{digit_width + 6:.1f}" height="111"/></clipPath>'
+            f'<clipPath id="{clip_id}"><rect x="{x - 3:.1f}" y="72" '
+            f'width="{digit_width + 6:.1f}" height="124"/></clipPath>'
         )
         keyframes.append(
             f'@keyframes roll-{index}{{from{{transform:translateY(0)}}'
             f'to{{transform:translateY(-{distance}px)}}}}'
-            f'.roll-{index}{{animation:roll-{index} 1.35s cubic-bezier(.18,.75,.25,1) '
+            f'.roll-{index}{{animation:roll-{index} 1.2s cubic-bezier(.18,.75,.25,1) '
             f'{index * .045:.3f}s 1 both}}'
         )
         strip = "".join(
-            f'<text x="{x:.1f}" y="{234 + place * 124}" class="hero">{place % 10}</text>'
+            f'<text x="{x:.1f}" y="{174 + place * 140}" class="hero">{place % 10}</text>'
             for place in range(target + 1)
         )
         digits.append(
@@ -245,11 +261,11 @@ def render_svg(data: dict) -> str:
             f'transform="translate(0,-{distance})">{strip}</g></g>'
         )
         x += digit_width
-    colors = ["#172532", "#214455", "#2B6D80", "#47A8B6", "#83E1DA"]
+    colors = palette["levels"]
     columns = (len(data["days"]) + 6) // 7
-    pitch = min(20.0, 1060.0 / columns)
+    pitch = min(21.2, 1124.0 / columns)
     cell_size = pitch - 4
-    calendar_x, calendar_y = 74.0, 380.0
+    calendar_x, calendar_y = 40.0, 272.0
     calendar, month_labels = [], []
     prior_month = None
     for index, day in enumerate(data["days"]):
@@ -258,7 +274,7 @@ def render_svg(data: dict) -> str:
         cx, cy = calendar_x + column * pitch, calendar_y + row * 20
         calendar.append(
             f'<rect x="{cx:.1f}" y="{cy:.1f}" width="{cell_size:.1f}" height="16" '
-            f'rx="3" fill="{colors[day["level"]]}">'
+            f'rx="2.5" fill="{colors[day["level"]]}">'
             f'<title>{day["date"]}: {day["count"]:,} '
             f'{"contribution" if day["count"] == 1 else "contributions"}</title></rect>'
         )
@@ -266,66 +282,46 @@ def render_svg(data: dict) -> str:
             # Omit edge month labels if they would overlap or extend past frame.
             if column < columns - 2:
                 month_labels.append(
-                    f'<text x="{cx:.1f}" y="365" class="month">{MONTHS[parsed.month - 1][:3]}</text>'
+                    f'<text x="{cx:.1f}" y="256" class="month">{MONTHS[parsed.month - 1][:3]}</text>'
                 )
             prior_month = (parsed.year, parsed.month)
     legend = "".join(
-        f'<rect x="{1014 + index * 22}" y="544" width="16" height="16" '
-        f'rx="3" fill="{color}"/>' for index, color in enumerate(colors)
+        f'<rect x="{1014 + index * 22}" y="426" width="16" height="16" '
+        f'rx="2.5" fill="{color}"/>' for index, color in enumerate(colors)
     )
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="activity-title activity-description">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="490" viewBox="0 0 1200 490" role="img" aria-labelledby="activity-title activity-description">
 <title id="activity-title">{escape(title)}</title>
 <desc id="activity-description">{escape(description)}</desc>
 <defs>
-  <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B111B"/><stop offset="1" stop-color="#0E1925"/></linearGradient>
-  <radialGradient id="ambient" cx=".95" cy="0" r=".8"><stop stop-color="#266079" stop-opacity=".13"/><stop offset="1" stop-color="#266079" stop-opacity="0"/></radialGradient>
   {"".join(definitions)}
 </defs>
 <style>
-  text{{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}}
-  .hero{{font-size:{font_size:.1f}px;font-weight:750;fill:#EDF4FA;letter-spacing:-2px}}
-  .muted{{fill:#94A8BA}} .month{{fill:#9EB0BF;font-size:15px}}
-  .entry{{animation:arrive .75s ease-out .1s 1 both}}
-  @keyframes arrive{{from{{opacity:0;transform:translateY(7px)}}to{{opacity:1;transform:translateY(0)}}}}
+  text{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;font-variant-numeric:tabular-nums;fill:{palette["foreground"]}}}
+  .hero{{font-size:{font_size:.1f}px;font-weight:650;letter-spacing:-2.5px}}
+  .muted{{fill:{palette["muted"]}}} .month{{fill:{palette["muted"]};font-size:16px}}
   {"".join(keyframes)}
   @media(prefers-reduced-motion:reduce){{*{{animation:none!important}}}}
 </style>
-<rect x=".5" y=".5" width="1199" height="619" rx="24" fill="url(#background)" stroke="#263646"/>
-<rect x="1" y="1" width="1198" height="618" rx="24" fill="url(#ambient)"/>
-<rect x="48" y="38" width="5" height="20" rx="2.5" fill="#75D7D2"/>
-<text x="67" y="54" fill="#C1D1DF" font-size="19" font-weight="650" letter-spacing="2.2">ENGINEERING ACTIVITY</text>
-<text x="1152" y="53" text-anchor="end" fill="#96ACBF" font-size="17">@{LOGIN}</text>
-<line x1="48" y1="78" x2="1152" y2="78" stroke="#263646"/>
-<text x="48" y="124" fill="#D5E2EC" font-size="23" font-weight="550">Contributions in the last year</text>
+<rect x=".5" y=".5" width="1199" height="489" rx="12" fill="{palette["background"]}" stroke="{palette["border"]}"/>
+<text x="40" y="53" class="muted" font-size="19" font-weight="600" letter-spacing="1.7">A YEAR OF BUILDING</text>
 <g aria-hidden="true">{"".join(digits)}</g>
-<text x="48" y="276" class="muted" font-size="18">As reported by GitHub</text>
-<g class="entry">
-  <rect x="654" y="108" width="230" height="174" rx="14" fill="#111F2C" stroke="#2A3C4E"/>
-  <text x="678" y="143" fill="#A8BED0" font-size="19">Active days</text>
-  <text x="678" y="214" fill="#7AC7F9" font-size="60" font-weight="700">{active}</text>
-  <text x="678" y="254" class="muted" font-size="16">in displayed period</text>
-  <rect x="902" y="108" width="250" height="174" rx="14" fill="#111F2C" stroke="#2A3C4E"/>
-  <text x="926" y="143" fill="#A8BED0" font-size="19">Longest active run</text>
-  <text x="926" y="214" fill="#D5BB87" font-size="60" font-weight="700">{longest}<tspan dx="9" fill="#9DAFBE" font-size="23" font-weight="500">days</tspan></text>
-  <text x="926" y="254" class="muted" font-size="16">in displayed period</text>
-</g>
-<line x1="48" y1="310" x2="1152" y2="310" stroke="#263646"/>
-<text x="48" y="341" fill="#D5E2EC" font-size="20" font-weight="600">Contribution calendar</text>
-<text x="1152" y="341" text-anchor="end" fill="#9EB0BF" font-size="16">{escape(window)}</text>
-<g aria-hidden="true" class="entry">
+<text x="40" y="211" font-size="23">contributions in the last year</text>
+<line x1="560" y1="113" x2="560" y2="212" stroke="{palette["border"]}"/>
+<text x="588" y="157" font-size="52" font-weight="600" letter-spacing="-.8">{active}</text>
+<text x="588" y="199" class="muted" font-size="21">active days</text>
+<line x1="850" y1="113" x2="850" y2="212" stroke="{palette["border"]}"/>
+<text x="878" y="157" font-size="52" font-weight="600" letter-spacing="-.8">{longest}<tspan dx="9" font-size="23" font-weight="400" letter-spacing="0">days</tspan></text>
+<text x="878" y="199" class="muted" font-size="21">longest active run</text>
+<g aria-hidden="true">
   {"".join(month_labels)}
-  <text x="47" y="413" text-anchor="middle" class="month">M</text>
-  <text x="47" y="453" text-anchor="middle" class="month">W</text>
-  <text x="47" y="493" text-anchor="middle" class="month">F</text>
   {"".join(calendar)}
 </g>
-<text x="48" y="558" class="muted" font-size="16">Daily contributions across the displayed year</text>
-<text x="1000" y="558" text-anchor="end" class="month">Less</text>
+<text x="40" y="440" class="muted" font-size="16">GitHub public calendar · Updated {escape(updated)}</text>
+<text x="1000" y="440" text-anchor="end" class="month">Less</text>
 {legend}
-<text x="1125" y="558" class="month">More</text>
-<line x1="48" y1="578" x2="1152" y2="578" stroke="#263646"/>
-<text x="48" y="603" class="muted" font-size="15">Source: github.com/irvinbuffalo · Public contribution calendar</text>
-<text x="1152" y="603" text-anchor="end" fill="#A6BBCD" font-size="15">Updated {escape(updated)}</text>
+<text x="1125" y="440" class="month">More</text>
+<text x="40" y="466" class="muted" font-size="15">{escape(window)}</text>
+<text x="1160" y="466" text-anchor="end" class="muted" font-size="15">Active days and longest run within the displayed period.</text>
 </svg>
 '''
 
@@ -348,11 +344,13 @@ def fetch_calendar() -> dict:
     return parse_calendar(html, datetime.now(timezone.utc))
 
 
-def write_outputs(snapshot: dict, svg: str) -> None:
+def write_outputs(snapshot: dict, svgs: dict[str, str]) -> None:
     """Stage validated output before atomic replacement of each destination."""
     outputs = {
         ROOT / "data/public-activity.json": json.dumps(snapshot, indent=2) + "\n",
-        ROOT / "assets/github-activity.svg": svg,
+        ROOT / "assets/github-activity-light.svg": svgs["light"],
+        ROOT / "assets/github-activity-dark.svg": svgs["dark"],
+        ROOT / "assets/github-activity.svg": svgs["dark"],
     }
     staged: list[tuple[str, Path]] = []
     try:
@@ -383,13 +381,18 @@ def main() -> int:
             validate_snapshot(json.loads(arguments.input.read_text(encoding="utf-8")))
             if arguments.input else fetch_calendar()
         )
-        svg = render_svg(snapshot)
-        # Verify the generated document before replacing either output file.
+        svgs = {theme: render_svg(snapshot, theme) for theme in ("light", "dark")}
+        # Verify both themes before replacing any output file.
         import xml.etree.ElementTree as ET
-        ET.fromstring(svg)
-        write_outputs(snapshot, svg)
+        for svg in svgs.values():
+            ET.fromstring(svg)
     except Exception as error:
         print(f"Activity refresh failed; existing output retained: {error}", file=sys.stderr)
+        return 1
+    try:
+        write_outputs(snapshot, svgs)
+    except Exception as error:
+        print(f"Activity output replacement failed: {error}", file=sys.stderr)
         return 1
     print(
         f"Rendered {snapshot['total']:,} contributions across {snapshot['active_days']} "
