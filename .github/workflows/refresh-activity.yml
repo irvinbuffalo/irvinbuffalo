@@ -15,7 +15,7 @@ concurrency:
 jobs:
   refresh:
     if: github.repository == 'irvinbuffalo/irvinbuffalo' && github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, Linux, X64, shadowsnow-profile]
     timeout-minutes: 5
     steps:
       - name: Check out the current profile
